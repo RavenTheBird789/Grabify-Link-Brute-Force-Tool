@@ -10,7 +10,7 @@ Explanation
 ![Alt text](Images/Screenshot_20260811_142200_Chrome.jpg)
 
 Requirements:
-* Ensure that the latest version of python is installed in your terminal (python 3.x)
+* Ensure that the latest version of python is installed in your terminal (python 3.9+)
 
 Recommendations:
 * Use a VPN while using this tool (Proton or Mullvad are encouraged)
