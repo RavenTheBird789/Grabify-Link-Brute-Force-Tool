@@ -33,7 +33,7 @@ To run
 python3 gLink_BF_Tool.py
 ```
 
-Optional shortcut
+Optional shortcut (in bash)
 
 ```bash
 alias gl="python3 gLink_BF_Tool.py"
